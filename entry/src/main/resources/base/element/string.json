@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "本地可视化账本"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "分类消费房间"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "一屋账事"
+    }
+  ]
+}

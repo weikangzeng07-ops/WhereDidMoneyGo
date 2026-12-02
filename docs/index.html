@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="一屋账事是一个离线运行的鸿蒙原生记账应用。这里展示模拟器测试版的功能和实际运行界面。">
+  <title>一屋账事 · 鸿蒙模拟器离线测试版</title>
+  <link rel="icon" href="images/app-icon.png">
+  <link rel="stylesheet" href="showcase.css">
+</head>
+<body>
+  <header class="shell header">
+    <a class="brand" href="#top">
+      <img src="images/app-icon.png" alt="" width="40" height="40">
+      <span>一屋账事</span>
+    </a>
+    <nav aria-label="页面导航">
+      <a href="#screens">界面</a>
+      <a href="#try">运行方式</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">HarmonyOS 原生应用 · v2.2.1</p>
+        <h1 id="hero-title">进一间小屋，<br>看钱花在哪儿。</h1>
+        <p class="lead">餐桌记下餐饮，书架记下学习。点开家具就能查看分类明细，也能直接记一笔。</p>
+        <a class="button" href="#screens">查看模拟器界面 <span aria-hidden="true">↓</span></a>
+        <p class="version">模拟器测试版 · 本地账本 · 无需服务器</p>
+      </div>
+      <figure class="hero-art">
+        <img class="room" src="../entry/src/main/resources/base/media/room_day.png" alt="">
+        <img class="phone" src="screenshots/29-contrast-home.jpeg" alt="Pura 90 Pro 模拟器中的一屋账事首页，小屋里的家具上显示测试账本的分类金额">
+        <figcaption>Pura 90 Pro 模拟器 · 测试账本</figcaption>
+      </figure>
+    </section>
+
+    <section class="gallery" id="screens" aria-labelledby="gallery-title">
+      <div class="shell">
+        <h2 id="gallery-title">从记一笔，到看懂一整月</h2>
+        <p class="section-intro">以下画面来自模拟器，金额为测试数据。</p>
+        <div class="screen-grid">
+          <figure>
+            <a href="screenshots/30-contrast-room-focus.jpeg">
+              <img loading="lazy" src="screenshots/30-contrast-room-focus.jpeg" width="1256" height="2760" alt="餐桌聚焦和餐饮分类明细">
+            </a>
+            <figcaption><strong>消费房间</strong><span>点击家具看分类明细、消费占比和逐笔账单。</span></figcaption>
+          </figure>
+          <figure>
+            <a href="screenshots/31-contrast-history.jpeg">
+              <img loading="lazy" src="screenshots/31-contrast-history.jpeg" width="1256" height="2760" alt="房间时光机的日期选择和时间轴">
+            </a>
+            <figcaption><strong>房间时光机</strong><span>拖动时间轴回看开销，也能对比两个周期。</span></figcaption>
+          </figure>
+          <figure>
+            <a href="screenshots/33-contrast-decision.jpeg">
+              <img loading="lazy" src="screenshots/33-contrast-decision.jpeg" width="1256" height="2760" alt="消费决策实验室展示购买前后的预算结果">
+            </a>
+            <figcaption><strong>消费决策实验室</strong><span>试算一笔计划支出对预算和储蓄目标的影响。</span></figcaption>
+          </figure>
+          <figure>
+            <a href="screenshots/32-contrast-fund-flow.jpeg">
+              <img loading="lazy" src="screenshots/32-contrast-fund-flow.jpeg" width="1256" height="2760" alt="资金流向图展示收入来源与支出去向">
+            </a>
+            <figcaption><strong>资金流向</strong><span>沿图表查看收入来源和支出去向。</span></figcaption>
+          </figure>
+        </div>
+        <p class="more">更多界面包括<a href="screenshots/34-contrast-editor.jpeg">记账面板</a>、<a href="screenshots/26-diagnosis-evidence.jpeg">消费诊断依据</a>和<a href="screenshots/24-wish-list.jpeg">愿望清单</a>。</p>
+      </div>
+    </section>
+
+    <section class="shell run" id="try" aria-labelledby="run-title">
+      <div>
+        <p class="eyebrow">运行方式</p>
+        <h2 id="run-title">在模拟器里体验</h2>
+        <p>用 DevEco Studio 打开工程，选择支持 API 26 的手机模拟器，然后运行 <code>entry</code>。从应用首页进入「示例体验」即可查看预置的测试数据。</p>
+      </div>
+      <div class="run-note">
+        <h3>离线账本</h3>
+        <p>实际记账数据保存在设备内。示例体验、消费试算和真实账本各自独立。</p>
+        <a href="../README.md">查看源码和构建说明</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer"><span>一屋账事</span><span>ArkTS · ArkUI · ArkData</span></footer>
+</body>
+</html>

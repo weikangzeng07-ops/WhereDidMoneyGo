@@ -1,0 +1,124 @@
+:root {
+  color-scheme: light;
+  --paper: #fff8ec;
+  --gallery: #f6e5d0;
+  --ink: #38251a;
+  --muted: #6e4f3b;
+  --accent: #8b432c;
+  --line: #dec5ad;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.65 system-ui, "Microsoft YaHei", sans-serif;
+}
+
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { line-height: 1.23; }
+a { color: var(--accent); text-underline-offset: .22em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; border-radius: 4px; }
+img { display: block; max-width: 100%; }
+.shell { width: min(1120px, 100% - 48px); margin-inline: auto; }
+
+.header, .footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  min-height: 72px;
+}
+.header { border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 750; text-decoration: none; }
+.brand img { border-radius: 11px; }
+nav { display: flex; gap: clamp(12px, 3vw, 32px); }
+nav a { color: var(--muted); font-size: .9rem; text-decoration: none; }
+nav a:hover { color: var(--accent); text-decoration: underline; }
+
+.hero {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: clamp(28px, 5vw, 64px);
+  align-items: center;
+  padding-block: clamp(36px, 5.2vw, 82px);
+}
+.eyebrow { color: var(--accent); font-size: .86rem; font-weight: 750; }
+h1 { margin-block: 13px 21px; font-size: clamp(2.65rem, 5.5vw, 4.6rem); letter-spacing: -.065em; }
+.lead { max-width: 23em; color: var(--muted); font-size: 1.08rem; }
+.button {
+  display: inline-flex;
+  gap: 12px;
+  margin-top: 23px;
+  padding: 11px 17px;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #fffaf3;
+  font-weight: 650;
+  text-decoration: none;
+}
+.button:hover { background: #71331f; }
+.version { margin-top: 17px; color: var(--muted); font-size: .84rem; }
+.hero-art {
+  position: relative;
+  isolation: isolate;
+  min-height: 455px;
+  overflow: hidden;
+  background: #e2b391;
+  border-radius: 26px;
+  display: grid;
+  align-items: center;
+  justify-items: end;
+  padding: 26px;
+}
+.room { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.phone {
+  width: clamp(160px, 19vw, 204px);
+  border: 5px solid #38251a;
+  border-radius: 21px;
+  box-shadow: 0 12px 35px #4d2a1960;
+}
+.hero-art figcaption {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+  padding: 4px 9px;
+  border-radius: 7px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: .72rem;
+}
+
+.gallery { background: var(--gallery); padding-block: clamp(35px, 6vw, 66px); }
+h2 { font-size: clamp(1.75rem, 4vw, 2.7rem); letter-spacing: -.035em; }
+.section-intro { margin-block: 10px 24px; color: var(--muted); }
+.screen-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(10px, 2vw, 24px); }
+.screen-grid figure { padding: 12px; background: var(--paper); border-radius: 16px; }
+.screen-grid img { width: min(100%, 204px); height: auto; margin-inline: auto; border-radius: 10px; border: 1px solid var(--line); }
+.screen-grid figcaption { display: grid; gap: 3px; padding: 10px 3px 2px; }
+.screen-grid span, .more { color: var(--muted); font-size: .9rem; }
+.more { margin-top: 20px; }
+.run { display: grid; grid-template-columns: 1.2fr .8fr; gap: clamp(20px, 6vw, 70px); align-items: center; padding-block: 53px; }
+.run h2 { margin-block: 6px 12px; }
+.run p + a { display: inline-block; margin-top: 8px; }
+.run-note { padding: 20px; border: 1px solid var(--line); border-radius: 14px; }
+.run-note h3 { margin-bottom: 6px; }
+.footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .86rem; }
+
+@media (max-width: 760px) {
+  .shell { width: calc(100% - 32px); }
+  .hero, .run { grid-template-columns: 1fr; }
+  .hero-art { min-height: 370px; }
+  .screen-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 450px) {
+  .hero-art { padding: 14px 16px 42px; min-height: 360px; }
+  .phone { width: 144px; border-width: 4px; border-radius: 15px; }
+  .hero-art figcaption { bottom: 10px; left: 10px; }
+  .screen-grid figure { padding: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
